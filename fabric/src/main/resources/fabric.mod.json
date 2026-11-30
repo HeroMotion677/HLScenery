@@ -16,7 +16,7 @@
   "environment": "*",
   "entrypoints": {
     "main": [
-      "com.badgerson.larion.LarionMod"
+      "com.hlstudios.hlscnery.hlsceneryMod"
     ]
   },
   "mixins": [
