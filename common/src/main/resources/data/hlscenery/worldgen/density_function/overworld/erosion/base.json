@@ -3,7 +3,7 @@
   "argument": {
     "type": "minecraft:noise",
     "noise": "hlscenery:erosion/base",
-    "xz_scale": 0.23,
+    "xz_scale": 0.27,
     "y_scale": 0.0
   }
 }

@@ -27,7 +27,7 @@
             "argument": {
               "type": "minecraft:noise",
               "noise": "hlscenery:continents/extra_a1",
-              "xz_scale": 0.35,
+              "xz_scale": 0.25,
               "y_scale": 0
             }
           },
@@ -39,7 +39,7 @@
               "argument": {
                 "type": "minecraft:noise",
                 "noise": "hlscenery:continents/extra_a2",
-                "xz_scale": 0.35,
+                "xz_scale": 0.25,
                 "y_scale": 0
               }
             }
@@ -59,7 +59,7 @@
             "argument": {
               "type": "minecraft:noise",
               "noise": "hlscenery:continents/extra_b1",
-              "xz_scale": 0.35,
+              "xz_scale": 0.25,
               "y_scale": 0
             }
           },
@@ -71,7 +71,7 @@
               "argument": {
                 "type": "minecraft:noise",
                 "noise": "hlscenery:continents/extra_b2",
-                "xz_scale": 0.35,
+                "xz_scale": 0.25,
                 "y_scale": 0
               }
             }

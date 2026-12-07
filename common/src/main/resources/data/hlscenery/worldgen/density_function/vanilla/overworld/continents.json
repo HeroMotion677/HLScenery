@@ -10,7 +10,7 @@
         "argument2": {
           "type": "minecraft:noise",
           "noise": "hlscenery:continents/warp_x",
-          "xz_scale": 0.28,
+          "xz_scale": 0.18,
           "y_scale": 0.0
         }
       },
@@ -20,7 +20,7 @@
         "argument2": {
           "type": "minecraft:noise",
           "noise": "hlscenery:continents/warp_z",
-          "xz_scale": 0.28,
+          "xz_scale": 0.18,
           "y_scale": 0.0
         }
       }

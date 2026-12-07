@@ -8,7 +8,7 @@
       "argument": {
         "type": "minecraft:noise",
         "noise": "hlscenery:erosion/zones_a",
-        "xz_scale": 0.45,
+        "xz_scale": 0.15,
         "y_scale": 0.0
       }
     },
